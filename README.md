@@ -7,7 +7,7 @@ Welcome to my Python learning journey!
 - Star Patterns
 - Age Exception
 - Calculator
-- Future Java
+- Future Javaris
 
 ## Goal
 To improve my Python programming skills.
